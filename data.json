@@ -1,0 +1,20 @@
+{
+    "23001": {
+        "owner_name": "Miraj",
+        "balance": 3000,
+        "alarm_status": false,
+        "is_blocked": true
+    },
+    "23003": {
+        "owner_name": "Rafi",
+        "balance": 0,
+        "alarm_status": false,
+        "is_blocked": false
+    },
+    "23002": {
+        "owner_name": "Samira",
+        "balance": 0,
+        "alarm_status": false,
+        "is_blocked": false
+    }
+}
